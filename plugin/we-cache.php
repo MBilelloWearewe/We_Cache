@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       We Cache
- * Plugin URI:        https://wearewe.agency/
+ * Plugin URI:        https://github.com/MBilelloWearewe/We_Cache
  * Description:       Cache de página y optimizaciones de rendimiento para Core Web Vitals, sin CDN ni servicios externos.
  * Version:           1.0.1
  * Requires at least: 6.4
  * Requires PHP:      8.0
  * Author:            WeareWe
- * Author URI:        https://wearewe.agency/
+ * Author URI:        https://wearewe.one/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       we-cache

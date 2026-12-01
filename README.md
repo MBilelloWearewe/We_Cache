@@ -7,7 +7,11 @@
 [![PHP](https://img.shields.io/badge/PHP-8.0%2B-777bb4?style=flat-square)](https://www.php.net/)
 [![Licencia](https://img.shields.io/badge/licencia-GPL--2.0--or--later-16a34a?style=flat-square)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 
-**Desarrollado por [WeareWe](https://wearewe.agency/)** · [Contacto](https://wearewe.agency/) · [Manual completo](plugin/README.md) · [Changelog](CHANGELOG.md)
+<p>
+  <a href="https://wearewe.one/"><img src="assets/wearewe-logo.png" alt="WE — Agencia Digital" width="200"></a>
+</p>
+
+**Desarrollado por [WeareWe](https://wearewe.one/)** · [Contacto](mailto:hola@wearewe.one) · [Manual completo](plugin/README.md) · [Changelog](CHANGELOG.md)
 
 > **Lo medido, en una línea.** Mismo sitio con y sin We Cache, PageSpeed Insights (laboratorio), mediana de 3 corridas: puntaje mobile **46 → 76** y **57 → 70**; desktop **40 → 76** y **38 → 73**. TTFB medido en el servidor: **~15 ms con We Cache** contra **670–855 ms sin cache**. La cache del hosting sola también responde rápido (**~11 ms**), pero el puntaje no se mueve (**40 mobile / 43 desktop**). Todo, con gráficos y tablas, en [Resultados](#resultados).
 
@@ -409,8 +413,25 @@ GPL-2.0-or-later · Copyright (C) 2026 WeareWe.
 
 Este plugin se distribuye bajo la GNU General Public License, versión 2 o cualquier versión posterior: se puede usar, estudiar, modificar y redistribuir con la misma licencia. El texto completo está en <https://www.gnu.org/licenses/old-licenses/gpl-2.0.html>.
 
-Licenciamiento y soporte comercial: consultá a WeareWe en <https://wearewe.agency/>.
+Licenciamiento, soporte comercial e implementación a medida: escribinos a [hola@wearewe.one](mailto:hola@wearewe.one) o en <https://wearewe.one/#contacto>.
 
 ---
 
-Hecho por [WeareWe](https://wearewe.agency/).
+## Sobre WeareWe
+
+<a href="https://wearewe.one/"><img src="assets/wearewe-logo.png" alt="WE — Agencia Digital" width="160"></a>
+
+**WE** es una agencia de branding y plataformas digitales. En sus palabras: *"En WE activamos la integración potenciando marca, marketing, tecnología y datos, para que cada acción tenga impacto y cada área trabaje en la misma dirección."*
+
+We Cache nace del área de **Plataformas Digitales** (diseño y desarrollo web, mantenimiento web, ciberseguridad, integraciones e infraestructura): es la herramienta que usamos para que los sitios WordPress que construimos y mantenemos carguen rápido sin depender de servicios externos.
+
+Otras áreas: **Branding y Estrategia**, **Growth** (Paid Media, SEO & GEO, CRO, Analytics) e **IA y Automatización**.
+
+- Web: <https://wearewe.one/>
+- Contacto: [hola@wearewe.one](mailto:hola@wearewe.one)
+
+*Si tu empresa necesita ordenar su ecosistema digital, hablemos.*
+
+---
+
+Hecho por [WeareWe](https://wearewe.one/).

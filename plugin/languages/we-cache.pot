@@ -22,7 +22,12 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: we-cache.php
-msgid "https://wearewe.agency/"
+msgid "https://github.com/MBilelloWearewe/We_Cache"
+msgstr ""
+
+#. Author URI of the plugin
+#: we-cache.php
+msgid "https://wearewe.one/"
 msgstr ""
 
 #. Description of the plugin
