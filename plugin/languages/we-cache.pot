@@ -1,0 +1,1222 @@
+# Copyright (C) 2026 Wearewe
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: We Cache 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/we-cache\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T13:40:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: we-cache\n"
+
+#. Plugin Name of the plugin
+#: we-cache.php
+#: src/Admin/Page.php:157
+msgid "We Cache"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: we-cache.php
+msgid "https://wearewe.agency/"
+msgstr ""
+
+#. Description of the plugin
+#: we-cache.php
+msgid "Cache de página y optimizaciones de rendimiento para Core Web Vitals, sin CDN ni servicios externos."
+msgstr ""
+
+#. Author of the plugin
+#: we-cache.php
+msgid "Wearewe"
+msgstr ""
+
+#: includes/class-admin.php:115
+msgid "Multisitio no soportado en v1: el motor de cache no se activa en una red. El estado (configuración, generación y páginas) es compartido por todos los sitios, así que un administrador de un sitio no puede cambiarlo."
+msgstr ""
+
+#: includes/class-admin.php:131
+msgid "We Cache: advanced-cache.php no está en wp-content, así que WordPress no carga el motor aunque esté encendido. Se reinstala desde Herramientas → We Cache."
+msgstr ""
+
+#. translators: %s: name of the plugin that owns advanced-cache.php, or a generic "otro plugin".
+#: includes/class-admin.php:139
+#, php-format
+msgid "We Cache: advanced-cache.php lo administra ahora %s, así que el motor de este plugin dejó de servir. Se puede reinstalar (reemplazándolo) desde Herramientas → We Cache."
+msgstr ""
+
+#: includes/class-admin.php:140
+#: includes/class-admin.php:240
+#: includes/class-admin.php:275
+#: src/Admin/Page.php:445
+#: src/Admin/Page.php:496
+msgid "otro plugin"
+msgstr ""
+
+#. translators: 1: revision of the installed drop-in, 2: revision the plugin ships.
+#: includes/class-admin.php:148
+#, php-format
+msgid "We Cache: el drop-in instalado (revisión %1$d) quedó atrás de la del plugin (revisión %2$d). Se actualiza solo al entrar al panel; si este aviso sigue apareciendo, wp-content no es escribible."
+msgstr ""
+
+#: includes/class-admin.php:197
+msgid "encendido sin tráfico"
+msgstr ""
+
+#: includes/class-admin.php:198
+msgid "El motor está encendido pero los contadores no registran ni una decisión: o no hay tráfico, o el drop-in no se está ejecutando. Revisá advanced-cache.php y WP_CACHE."
+msgstr ""
+
+#: includes/class-admin.php:206
+msgid "sirviendo cache"
+msgstr ""
+
+#: includes/class-admin.php:207
+msgid "El motor entrega páginas guardadas."
+msgstr ""
+
+#: includes/class-admin.php:216
+msgid "solo-log: no se cachea ninguna página"
+msgstr ""
+
+#: includes/class-admin.php:217
+msgid "El plugin está instalado y el drop-in también, pero el motor está apagado: ninguna página se guarda ni se sirve desde cache."
+msgstr ""
+
+#: includes/class-admin.php:226
+msgid "drop-in no instalado"
+msgstr ""
+
+#: includes/class-admin.php:227
+msgid "Todavía no hay advanced-cache.php: el motor no puede cargarse."
+msgstr ""
+
+#: includes/class-admin.php:236
+msgid "drop-in de otro plugin"
+msgstr ""
+
+#. translators: %s: name of the plugin that owns advanced-cache.php, or a generic "otro plugin".
+#: includes/class-admin.php:239
+#, php-format
+msgid "advanced-cache.php lo administra %s."
+msgstr ""
+
+#: includes/class-admin.php:249
+msgid "falta WP_CACHE"
+msgstr ""
+
+#: includes/class-admin.php:250
+msgid "El drop-in está instalado pero wp-config.php no define WP_CACHE: WordPress nunca lo carga."
+msgstr ""
+
+#: includes/class-admin.php:266
+msgid "WP_CACHE en wp-config.php"
+msgstr ""
+
+#: includes/class-admin.php:270
+msgid "el drop-in advanced-cache.php"
+msgstr ""
+
+#. translators: %s: name of the plugin that owns advanced-cache.php, or a generic "otro plugin".
+#: includes/class-admin.php:274
+#, php-format
+msgid "un drop-in propio (advanced-cache.php lo administra %s)"
+msgstr ""
+
+#: includes/class-admin.php:280
+msgid "el motor encendido"
+msgstr ""
+
+#. translators: %s: list of the requirements that are not met.
+#: includes/class-admin.php:299
+#, php-format
+msgid "falta %s"
+msgstr ""
+
+#. translators: %s: list of the requirements that are not met.
+#: includes/class-admin.php:304
+#, php-format
+msgid "El motor no entrega páginas guardadas: falta %s. Se repara con `wp we-cache enable`."
+msgstr ""
+
+#. translators: %s: current mode label of the cache engine.
+#: includes/class-admin.php:347
+#, php-format
+msgid "We Cache está instalado en modo %s."
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Abrir el panel de We Cache"
+msgstr ""
+
+#: includes/class-admin.php:369
+#: includes/class-admin.php:393
+msgid "We Cache está sirviendo cache"
+msgstr ""
+
+#: includes/class-admin.php:394
+msgid "We Cache no entrega páginas guardadas"
+msgstr ""
+
+#: includes/class-admin.php:397
+msgid "Rendimiento"
+msgstr ""
+
+#: includes/class-admin.php:462
+#: src/Admin/Actions.php:200
+msgid "Sin permisos."
+msgstr ""
+
+#: includes/class-admin.php:468
+msgid "La sesión expiró o el enlace no es de este panel. Recargá la página y volvé a intentarlo."
+msgstr ""
+
+#: includes/class-admin.php:547
+msgid "El registro se apaga solo a las 24 h. Nunca guarda parámetros de URL ni IPs."
+msgstr ""
+
+#: includes/class-admin.php:548
+msgid "El registro está apagado. Los contadores de arriba no dependen de él."
+msgstr ""
+
+#: includes/class-admin.php:568
+msgid "Cache del navegador para estáticos (nginx)"
+msgstr ""
+
+#: includes/class-admin.php:569
+msgid "Va dentro del bloque server {} del sitio, antes del location / existente. Un merge manual: nginx no lee .htaccess."
+msgstr ""
+
+#: includes/class-admin.php:578
+msgid "Servir el HTML sin PHP (nginx)"
+msgstr ""
+
+#: includes/class-admin.php:579
+msgid "Los map van en http {} y el restore dentro del server {}, antes del try_files del location / existente."
+msgstr ""
+
+#: includes/class-admin.php:639
+msgid "instalar el drop-in"
+msgstr ""
+
+#: includes/class-admin.php:652
+msgid "quitar el drop-in"
+msgstr ""
+
+#: includes/class-admin.php:664
+msgid "reemplazar el drop-in de otro plugin"
+msgstr ""
+
+#: includes/class-admin.php:669
+msgid "activar el motor"
+msgstr ""
+
+#: includes/class-admin.php:689
+msgid "desactivar el motor"
+msgstr ""
+
+#: includes/class-admin.php:693
+msgid "encender el registro 24 h"
+msgstr ""
+
+#: includes/class-admin.php:696
+msgid "No se pudo crear el directorio del registro."
+msgstr ""
+
+#: includes/class-admin.php:699
+msgid "apagar el registro"
+msgstr ""
+
+#: includes/class-admin.php:702
+msgid "No se pudo escribir config.php."
+msgstr ""
+
+#: includes/class-adminstorage.php:158
+msgid "Grupo de ajustes desconocido."
+msgstr ""
+
+#: includes/class-adminstorage.php:162
+msgid "No se pudieron guardar los ajustes."
+msgstr ""
+
+#: includes/class-adminstorage.php:166
+msgid "No se pudieron guardar los ajustes: el valor leído no coincide con el guardado."
+msgstr ""
+
+#. translators: %s: name of the operation that was requested.
+#: src/Admin/Actions.php:211
+#, php-format
+msgid "Operación desconocida: %s."
+msgstr ""
+
+#: src/Admin/Actions.php:212
+msgid "(vacía)"
+msgstr ""
+
+#: src/Admin/Actions.php:221
+msgid "La sesión expiró o el formulario no es de este panel. Recargá la página y volvé a intentarlo."
+msgstr ""
+
+#: src/Admin/Actions.php:225
+msgid "La acción es destructiva y necesita confirmación: volvé a intentarlo desde el panel."
+msgstr ""
+
+#: src/Admin/Actions.php:259
+msgid "Ajustes guardados."
+msgstr ""
+
+#: src/Admin/Actions.php:277
+msgid "Pegá el contenido del archivo de ajustes antes de importar."
+msgstr ""
+
+#: src/Admin/Actions.php:286
+msgid "Ajustes importados."
+msgstr ""
+
+#: src/Admin/Actions.php:295
+msgid "Ajustes restablecidos a los valores por defecto."
+msgstr ""
+
+#: src/Admin/Actions.php:305
+msgid "Operación desconocida."
+msgstr ""
+
+#. translators: %s: label of the operation that just finished.
+#: src/Admin/Actions.php:317
+#, php-format
+msgid "Listo: %s."
+msgstr ""
+
+#. translators: %s: reason the purge failed.
+#: src/Admin/Actions.php:337
+#, php-format
+msgid "No se pudo invalidar la cache: %s"
+msgstr ""
+
+#: src/Admin/Actions.php:347
+msgid "La cache ya estaba vacía: no había páginas para borrar."
+msgstr ""
+
+#. translators: %s: number of removed cached pages.
+#: src/Admin/Actions.php:353
+#, php-format
+msgid "Cache invalidada: %s página borrada."
+msgid_plural "Cache invalidada: %s páginas borradas."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: result of the settings write, 2: reason the purge failed.
+#: src/Admin/Actions.php:378
+#, php-format
+msgid "%1$s Los ajustes se guardaron, pero no se pudo invalidar la cache: %2$s"
+msgstr ""
+
+#. translators: %s: result of the settings write.
+#: src/Admin/Actions.php:389
+#, php-format
+msgid "%s Se invalidó la cache porque el cambio afecta al HTML."
+msgstr ""
+
+#: src/Admin/Actions.php:413
+msgid "La operación falló."
+msgstr ""
+
+#: src/Admin/Page.php:166
+msgid "Sin permisos para administrar la cache de este sitio."
+msgstr ""
+
+#: src/Admin/Page.php:195
+msgid "Pestañas de We Cache"
+msgstr ""
+
+#: src/Admin/Page.php:242
+msgid "Esta pestaña no tiene ajustes que guardar."
+msgstr ""
+
+#: src/Admin/Page.php:263
+msgid "Guardar cambios"
+msgstr ""
+
+#: src/Admin/Page.php:379
+msgid "sin datos del motor"
+msgstr ""
+
+#: src/Admin/Page.php:382
+#: src/Admin/Page.php:516
+msgid "Estado"
+msgstr ""
+
+#. translators: %d: number of environment requirements that are not met.
+#: src/Admin/Page.php:397
+#, php-format
+msgid "%d requisito del entorno sin cumplir: el motor no se puede activar hasta resolverlo."
+msgid_plural "%d requisitos del entorno sin cumplir: el motor no se puede activar hasta resolverlos."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Page.php:403
+msgid "Todos los requisitos del motor están cumplidos."
+msgstr ""
+
+#. translators: %d: number of checks nobody could verify.
+#: src/Admin/Page.php:412
+#, php-format
+msgid "%d comprobación no se pudo verificar y no cuenta como aprobada."
+msgid_plural "%d comprobaciones no se pudieron verificar y no cuentan como aprobadas."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Page.php:419
+msgid "Motor"
+msgstr ""
+
+#: src/Admin/Page.php:421
+msgid "Páginas guardadas"
+msgstr ""
+
+#: src/Admin/Page.php:422
+msgid "Tamaño en disco"
+msgstr ""
+
+#: src/Admin/Page.php:423
+msgid "Generación"
+msgstr ""
+
+#: src/Admin/Page.php:424
+msgid "Drop-in"
+msgstr ""
+
+#: src/Admin/Page.php:427
+msgid "Acciones"
+msgstr ""
+
+#: src/Admin/Page.php:431
+msgid "Quitar drop-in"
+msgstr ""
+
+#: src/Admin/Page.php:431
+msgid "¿Quitar el drop-in? El motor deja de cargarse y ninguna página se sirve desde cache."
+msgstr ""
+
+#: src/Admin/Page.php:433
+msgid "Instalar drop-in"
+msgstr ""
+
+#: src/Admin/Page.php:440
+msgid "Reemplazar el drop-in de otro plugin"
+msgstr ""
+
+#. translators: %s: name of the plugin that owns the drop-in.
+#: src/Admin/Page.php:444
+#, php-format
+msgid "¿Reemplazar el drop-in de %s? Ese plugin deja de cachear."
+msgstr ""
+
+#: src/Admin/Page.php:451
+msgid "Desactivar y volver a solo-log"
+msgstr ""
+
+#. translators: %d: number of environment requirements that are not met.
+#: src/Admin/Page.php:458
+#, php-format
+msgid "Activar el motor (bloqueado: %d requisito sin cumplir)"
+msgstr ""
+
+#: src/Admin/Page.php:464
+msgid "Activar el motor"
+msgstr ""
+
+#: src/Admin/Page.php:469
+msgid "Invalidar toda la cache"
+msgstr ""
+
+#: src/Admin/Page.php:471
+msgid "¿Invalidar toda la cache? Las páginas se vuelven a generar en la próxima visita."
+msgstr ""
+
+#: src/Admin/Page.php:484
+msgid "no instalado"
+msgstr ""
+
+#: src/Admin/Page.php:488
+msgid "instalado por este plugin"
+msgstr ""
+
+#. translators: %s: plugin that owns advanced-cache.php.
+#: src/Admin/Page.php:495
+#, php-format
+msgid "administrado por %s"
+msgstr ""
+
+#: src/Admin/Page.php:512
+msgid "Requisitos del entorno"
+msgstr ""
+
+#: src/Admin/Page.php:514
+msgid "Requisito"
+msgstr ""
+
+#: src/Admin/Page.php:515
+msgid "Valor"
+msgstr ""
+
+#: src/Admin/Page.php:517
+msgid "Qué significa"
+msgstr ""
+
+#: src/Admin/Page.php:521
+msgid "No hay comprobaciones cargadas."
+msgstr ""
+
+#: src/Admin/Page.php:528
+msgid "La lista se cortó: usá «wp we-cache diagnose» para verla completa."
+msgstr ""
+
+#: src/Admin/Page.php:554
+msgid "Reglas para nginx y CDN"
+msgstr ""
+
+#: src/Admin/Page.php:555
+msgid "Tu servidor puede no leer .htaccess. Copiá el bloque que corresponda en la configuración del servidor: el plugin no la escribe por vos."
+msgstr ""
+
+#: src/Admin/Page.php:568
+msgid "Contadores de la última ventana"
+msgstr ""
+
+#: src/Admin/Page.php:571
+msgid "Todavía no hay contadores: el motor los escribe desde la primera visita que decide algo."
+msgstr ""
+
+#: src/Admin/Page.php:574
+msgid "Servidas desde cache"
+msgstr ""
+
+#: src/Admin/Page.php:575
+msgid "Generadas por WordPress"
+msgstr ""
+
+#: src/Admin/Page.php:576
+msgid "Tasa de acierto"
+msgstr ""
+
+#: src/Admin/Page.php:577
+msgid "Contando desde"
+msgstr ""
+
+#: src/Admin/Page.php:583
+msgid "Motivos por los que no se cacheó"
+msgstr ""
+
+#: src/Admin/Page.php:594
+msgid "Registro de decisiones"
+msgstr ""
+
+#: src/Admin/Page.php:597
+msgid "No hay registros. El registro está apagado o nadie visitó el sitio desde que se encendió."
+msgstr ""
+
+#: src/Admin/Page.php:630
+msgid "OK"
+msgstr ""
+
+#: src/Admin/Page.php:631
+msgid "Atención"
+msgstr ""
+
+#: src/Admin/Page.php:632
+msgid "Falta"
+msgstr ""
+
+#: src/Admin/Page.php:633
+#: src/Admin/Page.php:636
+msgid "No verificable"
+msgstr ""
+
+#: src/Admin/Page.php:647
+msgid "Exportar ajustes"
+msgstr ""
+
+#: src/Admin/Page.php:648
+msgid "Descarga un archivo JSON con todos los ajustes de este sitio. Sirve para copiar la configuración a otro sitio o para guardarla antes de un cambio grande."
+msgstr ""
+
+#: src/Admin/Page.php:653
+msgid "Descargar los ajustes"
+msgstr ""
+
+#: src/Admin/Page.php:655
+msgid "La descarga no está disponible en esta instalación: usá «wp we-cache config get» desde la línea de comandos."
+msgstr ""
+
+#: src/Admin/Page.php:658
+msgid "Importar ajustes"
+msgstr ""
+
+#: src/Admin/Page.php:659
+msgid "Pegá el contenido del archivo JSON. Se valida contra el esquema del plugin: si trae claves que este plugin no conoce o supera los 64 KB, no se importa nada."
+msgstr ""
+
+#: src/Admin/Page.php:661
+msgid "Contenido del archivo de ajustes"
+msgstr ""
+
+#: src/Admin/Page.php:663
+msgid "Importar"
+msgstr ""
+
+#: src/Admin/Page.php:664
+msgid "¿Importar estos ajustes? Se reemplazan los valores actuales del archivo y se invalida la cache."
+msgstr ""
+
+#: src/Admin/Page.php:669
+msgid "Restablecer"
+msgstr ""
+
+#: src/Admin/Page.php:670
+msgid "Vuelve todos los ajustes a su valor por defecto, que es el lado seguro de cada opción. No borra las páginas guardadas hasta que se purgue la cache."
+msgstr ""
+
+#: src/Admin/Page.php:674
+msgid "Restablecer los valores por defecto"
+msgstr ""
+
+#: src/Admin/Page.php:676
+msgid "¿Restablecer todos los ajustes? Se pierden los valores actuales."
+msgstr ""
+
+#: src/Admin/Schema.php:178
+msgid "Panel"
+msgstr ""
+
+#: src/Admin/Schema.php:179
+msgid "Estado del motor, acciones rápidas y estadísticas."
+msgstr ""
+
+#: src/Admin/Schema.php:182
+msgid "Cache"
+msgstr ""
+
+#: src/Admin/Schema.php:183
+msgid "Qué se guarda, por cuánto tiempo y para quién."
+msgstr ""
+
+#: src/Admin/Schema.php:186
+msgid "Archivos"
+msgstr ""
+
+#: src/Admin/Schema.php:187
+msgid "CSS y JavaScript propios del sitio."
+msgstr ""
+
+#: src/Admin/Schema.php:190
+msgid "Medios"
+msgstr ""
+
+#: src/Admin/Schema.php:191
+msgid "Imágenes, fondos y dimensiones."
+msgstr ""
+
+#: src/Admin/Schema.php:194
+msgid "Fuentes"
+msgstr ""
+
+#: src/Admin/Schema.php:195
+msgid "Precarga, font-display y conexiones previas."
+msgstr ""
+
+#: src/Admin/Schema.php:198
+msgid "Precarga"
+msgstr ""
+
+#: src/Admin/Schema.php:199
+msgid "Calentar la cache después de purgarla."
+msgstr ""
+
+#: src/Admin/Schema.php:202
+msgid "Avanzado"
+msgstr ""
+
+#: src/Admin/Schema.php:203
+msgid "Headers, límite de disco, proxy y reglas de servidor."
+msgstr ""
+
+#: src/Admin/Schema.php:206
+msgid "Diagnóstico"
+msgstr ""
+
+#: src/Admin/Schema.php:207
+msgid "Requisitos del entorno, contadores y registro."
+msgstr ""
+
+#: src/Admin/Schema.php:210
+msgid "Herramientas"
+msgstr ""
+
+#: src/Admin/Schema.php:211
+msgid "Exportar, importar y restablecer los ajustes."
+msgstr ""
+
+#: src/Admin/Schema.php:238
+msgid "cache del motor"
+msgstr ""
+
+#: src/Admin/Schema.php:239
+msgid "optimización de archivos"
+msgstr ""
+
+#: src/Admin/Schema.php:240
+msgid "medios y fuentes"
+msgstr ""
+
+#: src/Admin/Schema.php:241
+msgid "reglas de servidor"
+msgstr ""
+
+#: src/Admin/Schema.php:242
+msgid "precarga"
+msgstr ""
+
+#: src/Admin/Schema.php:255
+msgid "Riesgo bajo"
+msgstr ""
+
+#: src/Admin/Schema.php:256
+msgid "Riesgo medio"
+msgstr ""
+
+#: src/Admin/Schema.php:257
+msgid "Riesgo alto"
+msgstr ""
+
+#: src/Admin/Schema.php:681
+msgid "Tiempo de vida de las páginas (segundos)"
+msgstr ""
+
+#: src/Admin/Schema.php:682
+msgid "Cuánto tiempo se guarda una página antes de volver a generarse. 0 significa que no vence nunca y no se recomienda: los nonces que imprimen algunos plugins dejan de valer. Por defecto, 10 horas."
+msgstr ""
+
+#: src/Admin/Schema.php:696
+msgid "Cache separada para móviles"
+msgstr ""
+
+#: src/Admin/Schema.php:697
+msgid "Guarda una copia distinta para celulares. Con Divi es obligatorio: el tema entrega otra imagen y otro CSS al móvil. Cambiarlo invalida la cache entera."
+msgstr ""
+
+#: src/Admin/Schema.php:710
+msgid "Parámetros de URL que no cambian la página"
+msgstr ""
+
+#: src/Admin/Schema.php:711
+msgid "Uno por línea. Los parámetros de campaña y de analítica caen en la misma página cacheada en vez de generar una copia por variante. Un asterisco al final es prefijo."
+msgstr ""
+
+#: src/Admin/Schema.php:723
+msgid "Cookies que nunca reciben cache"
+msgstr ""
+
+#: src/Admin/Schema.php:724
+msgid "Prefijos de cookie, uno por línea. Quien tenga una de estas cookies recibe la página generada por WordPress, como un visitante con sesión iniciada. Las de sesión y las de contraseña son obligatorias y no se pueden quitar."
+msgstr ""
+
+#: src/Admin/Schema.php:735
+msgid "Cookies que separan copias"
+msgstr ""
+
+#: src/Admin/Schema.php:736
+msgid "Prefijos de cookie, uno por línea. La página se guarda en una copia por combinación de estas cookies. Es para contenido que cambia según una cookie (idioma, moneda), no para excluir visitantes."
+msgstr ""
+
+#: src/Admin/Schema.php:750
+msgid "Minificar CSS y JavaScript"
+msgstr ""
+
+#: src/Admin/Schema.php:751
+msgid "Entrega el CSS y el JS propios del sitio en versiones más livianas y las sirve desde la carpeta de cache. No toca archivos de otros dominios ni los que ya están minificados."
+msgstr ""
+
+#: src/Admin/Schema.php:763
+msgid "Tamaño máximo por archivo (bytes)"
+msgstr ""
+
+#: src/Admin/Schema.php:764
+msgid "Arriba de este tamaño el archivo se deja como está. Protege la memoria del servidor."
+msgstr ""
+
+#: src/Admin/Schema.php:778
+msgid "Archivos que no se minifican"
+msgstr ""
+
+#: src/Admin/Schema.php:779
+#: src/Admin/Schema.php:861
+#: src/Admin/Schema.php:901
+msgid "Fragmentos de URL, uno por línea."
+msgstr ""
+
+#: src/Admin/Schema.php:791
+msgid "Cargar el CSS sin bloquear"
+msgstr ""
+
+#: src/Admin/Schema.php:792
+msgid "La página se muestra antes de que lleguen todas las hojas de estilo. Se agrega un respaldo para navegadores sin JavaScript."
+msgstr ""
+
+#: src/Admin/Schema.php:804
+msgid "Modo de CSS asíncrono"
+msgstr ""
+
+#: src/Admin/Schema.php:805
+msgid "Por patrón es seguro y selectivo. Todo salvo el crítico necesita que pegues el CSS crítico abajo."
+msgstr ""
+
+#: src/Admin/Schema.php:809
+msgid "Sólo las hojas que coincidan"
+msgstr ""
+
+#: src/Admin/Schema.php:810
+msgid "Todo salvo el CSS crítico"
+msgstr ""
+
+#: src/Admin/Schema.php:821
+msgid "Hojas no críticas"
+msgstr ""
+
+#: src/Admin/Schema.php:822
+msgid "Fragmentos de URL, uno por línea (por ejemplo swiper, animate.css). Nunca pongas el CSS del tema: vas a ver la página sin estilos."
+msgstr ""
+
+#: src/Admin/Schema.php:834
+msgid "CSS crítico"
+msgstr ""
+
+#: src/Admin/Schema.php:835
+msgid "Reglas que se insertan en el head para que la parte visible se pinte al instante. Se pide por plantilla (home, página, entrada, archivo, producto)."
+msgstr ""
+
+#: src/Admin/Schema.php:847
+msgid "Nunca diferir"
+msgstr ""
+
+#: src/Admin/Schema.php:848
+msgid "Fragmentos de URL que siguen bloqueando aunque el modo sea todo asíncrono. Por defecto protege style.css y el CSS unificado de Divi."
+msgstr ""
+
+#: src/Admin/Schema.php:860
+msgid "Hojas que nunca se tocan"
+msgstr ""
+
+#: src/Admin/Schema.php:873
+msgid "Content-Security-Policy del sitio"
+msgstr ""
+
+#: src/Admin/Schema.php:874
+msgid "Lo completa el diagnóstico con el header real del sitio. Si la política no permite código en línea, el CSS asíncrono no se aplica: es una degradación segura, no un error."
+msgstr ""
+
+#: src/Admin/Schema.php:887
+msgid "Diferir JavaScript"
+msgstr ""
+
+#: src/Admin/Schema.php:888
+msgid "Los scripts se descargan en paralelo y se ejecutan después del HTML. Nunca se difieren jQuery, el plugin de cookies ni los scripts con código en línea pegado."
+msgstr ""
+
+#: src/Admin/Schema.php:900
+msgid "Scripts que no se difieren"
+msgstr ""
+
+#: src/Admin/Schema.php:913
+msgid "Terceros que no se difieren"
+msgstr ""
+
+#: src/Admin/Schema.php:914
+msgid "Fragmentos de URL de terceros que quedan para el retraso hasta la interacción, uno por línea."
+msgstr ""
+
+#: src/Admin/Schema.php:926
+msgid "Diferir también los scripts externos"
+msgstr ""
+
+#: src/Admin/Schema.php:927
+msgid "Apagado: los terceros se retrasan hasta la interacción. Diferirlos igual los descarga mientras la página carga."
+msgstr ""
+
+#: src/Admin/Schema.php:939
+msgid "Retrasar scripts de terceros"
+msgstr ""
+
+#: src/Admin/Schema.php:940
+msgid "Google Tag Manager, píxeles y chats no se descargan hasta que el visitante toca la página. Es la mayor mejora de velocidad de carga y la que más hay que probar."
+msgstr ""
+
+#: src/Admin/Schema.php:952
+msgid "Modo de retraso"
+msgstr ""
+
+#: src/Admin/Schema.php:953
+msgid "Sólo la lista blanca retrasa los terceros conocidos. Todo salvo las exclusiones es avanzado: probalo con el sitio abierto en otra pestaña."
+msgstr ""
+
+#: src/Admin/Schema.php:957
+msgid "Sólo la lista blanca"
+msgstr ""
+
+#: src/Admin/Schema.php:958
+msgid "Todo salvo las exclusiones"
+msgstr ""
+
+#: src/Admin/Schema.php:969
+msgid "Segundos de espera"
+msgstr ""
+
+#: src/Admin/Schema.php:970
+msgid "Si el visitante no interactúa, los scripts se cargan igual después de estos segundos. 0 significa sólo con interacción."
+msgstr ""
+
+#: src/Admin/Schema.php:985
+msgid "Terceros que se retrasan"
+msgstr ""
+
+#: src/Admin/Schema.php:986
+msgid "Dominios o fragmentos de URL, uno por línea."
+msgstr ""
+
+#: src/Admin/Schema.php:998
+msgid "Nunca retrasar"
+msgstr ""
+
+#: src/Admin/Schema.php:999
+msgid "Consentimiento y todo lo que tenga que correr antes que los tags, uno por línea. Un valor vacío retrasa todo lo demás: no borres esta lista sin probar el banner de cookies."
+msgstr ""
+
+#: src/Admin/Schema.php:1011
+msgid "Código en línea de terceros"
+msgstr ""
+
+#: src/Admin/Schema.php:1012
+msgid "Fragmentos del código en línea que arma el pedido de un tercero (por ejemplo gtm.start), uno por línea. El retraso mira la URL y este código."
+msgstr ""
+
+#: src/Admin/Schema.php:1024
+msgid "Modo seguro"
+msgstr ""
+
+#: src/Admin/Schema.php:1025
+msgid "En el modo avanzado deja afuera jQuery, WordPress, el tema y el consentimiento de cookies. Dejalo activado."
+msgstr ""
+
+#: src/Admin/Schema.php:1037
+msgid "URL del loader de retraso"
+msgstr ""
+
+#: src/Admin/Schema.php:1038
+msgid "Vacío usa el loader que trae el plugin. Sólo cambialo si servís el archivo desde un CDN propio."
+msgstr ""
+
+#: src/Admin/Schema.php:1052
+msgid "Imagen LCP"
+msgstr ""
+
+#: src/Admin/Schema.php:1053
+msgid "Marca como prioritaria la imagen más grande del primer pantallazo (no la primera del HTML), la saca del lazyload y la precarga. En Divi elige la imagen que corresponde a cada dispositivo."
+msgstr ""
+
+#: src/Admin/Schema.php:1066
+msgid "URL manual de la imagen LCP"
+msgstr ""
+
+#: src/Admin/Schema.php:1067
+msgid "Sólo si la detección automática falla. Pegá la URL de la imagen principal de esta página: tiene prioridad sobre la detección automática."
+msgstr ""
+
+#: src/Admin/Schema.php:1079
+msgid "Imágenes prioritarias"
+msgstr ""
+
+#: src/Admin/Schema.php:1080
+msgid "Cuántas imágenes de arriba de la página se cargan sin diferir. 1 es lo recomendado."
+msgstr ""
+
+#: src/Admin/Schema.php:1094
+msgid "Ancho de la variante móvil (px)"
+msgstr ""
+
+#: src/Admin/Schema.php:1095
+msgid "Ancho máximo de la cache móvil. Con Divi, 980. Cambialo sólo si cambiaste los breakpoints del tema."
+msgstr ""
+
+#: src/Admin/Schema.php:1109
+msgid "Diferir imágenes"
+msgstr ""
+
+#: src/Admin/Schema.php:1110
+msgid "Carga las imágenes y los iframes que están fuera de pantalla recién cuando el visitante llega. La imagen principal y las primeras N nunca se difieren."
+msgstr ""
+
+#: src/Admin/Schema.php:1123
+msgid "Imágenes sin diferir"
+msgstr ""
+
+#: src/Admin/Schema.php:1124
+msgid "Cuántas imágenes de arriba de la página se cargan siempre. 1 es lo recomendado."
+msgstr ""
+
+#: src/Admin/Schema.php:1139
+msgid "Diferir fondos"
+msgstr ""
+
+#: src/Admin/Schema.php:1140
+msgid "También difiere las imágenes de fondo de las secciones. Viene apagado: hasta que carga el script, el fondo se ve liso. Probalo antes de activarlo."
+msgstr ""
+
+#: src/Admin/Schema.php:1153
+msgid "Exclusiones"
+msgstr ""
+
+#: src/Admin/Schema.php:1154
+msgid "Clases CSS que nunca se optimizan, una por línea. Por defecto et_pb_slider: el slider de Divi mide sus diapositivas antes de que las imágenes diferidas tengan tamaño y se rompe."
+msgstr ""
+
+#: src/Admin/Schema.php:1167
+msgid "Completar dimensiones faltantes"
+msgstr ""
+
+#: src/Admin/Schema.php:1168
+msgid "Completa width y height de las imágenes locales para que el navegador reserve el espacio y no salte el contenido (CLS)."
+msgstr ""
+
+#: src/Admin/Schema.php:1183
+msgid "Optimizar fuentes"
+msgstr ""
+
+#: src/Admin/Schema.php:1184
+msgid "Precarga las fuentes del primer render y agrega font-display: swap a las locales. El texto se ve con la fuente del sistema mientras llega la del diseño."
+msgstr ""
+
+#: src/Admin/Schema.php:1197
+msgid "Precargar fuentes"
+msgstr ""
+
+#: src/Admin/Schema.php:1198
+msgid "Una URL por línea. El botón Detectar fuentes del primer render propone las que usa el body y los títulos, y vos confirmás antes de guardar."
+msgstr ""
+
+#: src/Admin/Schema.php:1210
+msgid "Google Fonts local"
+msgstr ""
+
+#: src/Admin/Schema.php:1211
+msgid "Activalo recién cuando las fuentes de Google estén alojadas en el sitio: quita el preconnect y el stylesheet remotos."
+msgstr ""
+
+#: src/Admin/Schema.php:1224
+msgid "font-display: swap"
+msgstr ""
+
+#: src/Admin/Schema.php:1225
+msgid "Agrega font-display: swap a las fuentes locales que no lo declaran, así el texto se ve con la fuente del sistema mientras llega la del diseño."
+msgstr ""
+
+#: src/Admin/Schema.php:1238
+msgid "Preconnect y dns-prefetch"
+msgstr ""
+
+#: src/Admin/Schema.php:1239
+msgid "Abre la conexión con los hosts que la página realmente usa. Un host cuyos scripts están retrasados no se preconnecta: esa conexión es justo la que el retraso evita."
+msgstr ""
+
+#: src/Admin/Schema.php:1252
+msgid "Preconnect"
+msgstr ""
+
+#: src/Admin/Schema.php:1253
+msgid "Un host por línea. Se agrega sólo si la página realmente lo usa y si sus requests no están retrasados."
+msgstr ""
+
+#: src/Admin/Schema.php:1265
+msgid "DNS-prefetch"
+msgstr ""
+
+#: src/Admin/Schema.php:1266
+msgid "Un host por línea, para conexiones que se abren más tarde (video, mapas, chat)."
+msgstr ""
+
+#: src/Admin/Schema.php:1278
+msgid "Hosts retrasados"
+msgstr ""
+
+#: src/Admin/Schema.php:1279
+msgid "Lo escribe el optimizador de retraso: son los hosts que nunca se preconnectan. No hace falta editarlo a mano."
+msgstr ""
+
+#: src/Admin/Schema.php:1294
+msgid "Precargar después de purgar"
+msgstr ""
+
+#: src/Admin/Schema.php:1295
+msgid "Después de purgar, el plugin pide en segundo plano las páginas del sitemap para que el primer visitante no pague la generación. Nunca lo hace durante una visita."
+msgstr ""
+
+#: src/Admin/Schema.php:1307
+msgid "URL del sitemap"
+msgstr ""
+
+#: src/Admin/Schema.php:1308
+msgid "Vacío: se usa /sitemap_index.xml, /wp-sitemap.xml o /sitemap.xml, el primero que exista."
+msgstr ""
+
+#: src/Admin/Schema.php:1319
+msgid "Verificar el certificado TLS en la precarga"
+msgstr ""
+
+#: src/Admin/Schema.php:1320
+msgid "Dejalo activado. Apagalo sólo en un sitio de desarrollo con un certificado autofirmado."
+msgstr ""
+
+#: src/Admin/Schema.php:1334
+msgid "Cache-Control de las páginas"
+msgstr ""
+
+#: src/Admin/Schema.php:1335
+msgid "Lo que el navegador guarda de una página servida por el motor. Este valor es el que corresponde a HTML dinámico: el navegador revalida y nunca muestra una copia vieja."
+msgstr ""
+
+#: src/Admin/Schema.php:1347
+msgid "s-maxage para el proxy del hosting (segundos)"
+msgstr ""
+
+#: src/Admin/Schema.php:1348
+msgid "0 = no se manda. Si tu hosting tiene un proxy que cachea HTML, las purgas del plugin lo invalidan y además esto le pone un techo. No lo actives sin verificar la purga del proxy."
+msgstr ""
+
+#: src/Admin/Schema.php:1362
+msgid "Tamaño máximo de la cache (bytes)"
+msgstr ""
+
+#: src/Admin/Schema.php:1363
+msgid "Cuando el árbol de páginas supera este tamaño, el recolector borra las más viejas. 500 MB es el valor por defecto; el mínimo es 10 MB y el máximo 10 GB."
+msgstr ""
+
+#: src/Admin/Schema.php:1376
+msgid "Confiar en el proxy del hosting"
+msgstr ""
+
+#: src/Admin/Schema.php:1377
+msgid "Usa X-Forwarded-Proto para decidir si la página se sirve por https. Activalo sólo si el sitio está detrás de un proxy o CDN y las URLs quedan en http; si te equivocás, se pueden guardar páginas con el esquema equivocado."
+msgstr ""
+
+#: src/Admin/Schema.php:1390
+msgid "Dominios propios adicionales (alias)"
+msgstr ""
+
+#: src/Admin/Schema.php:1391
+msgid "Un dominio por línea. El motor sólo sirve cache para los dominios del sitio y estos alias. Nunca un dominio ajeno."
+msgstr ""
+
+#: src/Admin/Schema.php:1402
+msgid "Cache del navegador para archivos estáticos"
+msgstr ""
+
+#: src/Admin/Schema.php:1403
+msgid "Le dice al navegador que guarde imágenes, fuentes, CSS y JS. No cambia el HTML: eso lo sigue decidiendo el motor. Escribe un bloque marcado en .htaccess."
+msgstr ""
+
+#: src/Admin/Schema.php:1415
+msgid "Cuánto guardar imágenes y fuentes (segundos)"
+msgstr ""
+
+#: src/Admin/Schema.php:1416
+msgid "Entre 4 meses y 1 año. Los archivos con la misma URL no cambian: si cambiás un logo, cambiá también su nombre."
+msgstr ""
+
+#: src/Admin/Schema.php:1429
+msgid "Cuánto guardar CSS y JS (segundos)"
+msgstr ""
+
+#: src/Admin/Schema.php:1430
+msgid "Entre 4 meses y 1 año. Si el tema o un plugin cambian el nombre del archivo, no hace falta tocar esto."
+msgstr ""
+
+#: src/Admin/Schema.php:1443
+msgid "Comprimir respuestas"
+msgstr ""
+
+#: src/Admin/Schema.php:1444
+msgid "Activa la compresión del servidor para CSS, JS, JSON y SVG. Si tu hosting ya la maneja en el proxy, podés dejarlo apagado."
+msgstr ""
+
+#: src/Admin/Schema.php:1456
+msgid "Servir el HTML sin PHP"
+msgstr ""
+
+#: src/Admin/Schema.php:1457
+msgid "El servidor entrega la página ya generada, sin arrancar WordPress. Baja el tiempo de respuesta, pero si hay cache móvil activa no se puede usar: en ese caso la sirve el motor."
+msgstr ""
+
+#: src/Admin/Schema.php:1469
+msgid "Guardar una copia comprimida (.gz)"
+msgstr ""
+
+#: src/Admin/Schema.php:1470
+msgid "Se guarda un .gz al lado de cada página y se sirve a quien lo acepte. Necesita mod_mime; si tu hosting no lo permite, desactivalo."
+msgstr ""
+
+#: src/Admin/Schema.php:1482
+msgid "Variante móvil de las copias estáticas"
+msgstr ""
+
+#: src/Admin/Schema.php:1483
+msgid "La mantiene la integración a partir de la cache móvil: con variante móvil activa, las copias estáticas no se generan porque el servidor no puede elegir la correcta."
+msgstr ""
+
+#: src/Admin/Settings.php:116
+msgid "La pestaña no existe."
+msgstr ""
+
+#. translators: %d: maximum size of the import file in kilobytes.
+#: src/Admin/Settings.php:251
+#, php-format
+msgid "El archivo es demasiado grande: el máximo son %d KB."
+msgstr ""
+
+#: src/Admin/Settings.php:260
+msgid "El archivo no es JSON válido."
+msgstr ""
+
+#: src/Admin/Settings.php:264
+msgid "El archivo no tiene la forma de un export de We Cache."
+msgstr ""
+
+#: src/Admin/Settings.php:274
+msgid "El archivo no lo generó We Cache."
+msgstr ""
+
+#: src/Admin/Settings.php:278
+msgid "El archivo es de otra versión del plugin y no se puede importar."
+msgstr ""
+
+#: src/Admin/Settings.php:284
+msgid "El archivo no trae ningún grupo de ajustes."
+msgstr ""
+
+#: src/Admin/Settings.php:299
+msgid "Un grupo del archivo no es una lista de ajustes."
+msgstr ""
+
+#. translators: %s: comma separated list of setting keys.
+#: src/Admin/Settings.php:332
+#, php-format
+msgid "El archivo trae claves que este plugin no conoce: %s."
+msgstr ""
+
+#. translators: %s: name of the settings group.
+#: src/Admin/Settings.php:423
+#, php-format
+msgid "No se pudieron guardar los ajustes de %s en el almacenamiento del plugin."
+msgstr ""

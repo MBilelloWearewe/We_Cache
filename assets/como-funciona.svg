@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif">
+<title>Cómo funciona We Cache</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#64748b"/></marker></defs>
+<rect x="0.5" y="0.5" width="879" height="419" rx="16" fill="#ffffff" stroke="#d8dee6" stroke-width="1"/>
+<text x="28" y="40" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">Cómo funciona</text>
+<text x="28" y="62" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Una optimización por página, al guardarla. Después el HTML se sirve desde disco, sin arrancar WordPress.</text>
+<line x1="28" y1="76" x2="852" y2="76" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="28" y="150" width="118" height="72" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="87" y="179" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">Visitante</text>
+<text x="87" y="197" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">anónimo</text>
+<rect x="174" y="150" width="140" height="72" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="244" y="179" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">Servidor web</text>
+<text x="244" y="197" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">nginx · Apache</text>
+<rect x="344" y="150" width="168" height="72" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="428" y="179" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">Drop-in</text>
+<text x="428" y="197" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">advanced-cache.php</text>
+<rect x="548" y="104" width="196" height="68" rx="10" fill="#ecfdf5" stroke="#5eead4" stroke-width="1.5"/>
+<text x="646" y="132" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">HIT · HTML en disco</text>
+<text x="646" y="150" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">ya optimizado</text>
+<rect x="548" y="232" width="196" height="68" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="646" y="260" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">MISS</text>
+<text x="646" y="278" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">WordPress + base de datos</text>
+<rect x="760" y="104" width="92" height="68" rx="10" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/>
+<text x="806" y="143" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">~15 ms</text>
+<rect x="760" y="232" width="92" height="68" rx="10" fill="#6b7280" stroke="#6b7280" stroke-width="1.5"/>
+<text x="806" y="271" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">~700–850 ms</text>
+<line x1="146" y1="186" x2="168" y2="186" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="314" y1="186" x2="338" y2="186" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="512" y1="174" x2="542" y2="142" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="512" y1="198" x2="542" y2="262" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="744" y1="138" x2="754" y2="138" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="744" y1="266" x2="754" y2="266" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="646" y1="228" x2="646" y2="178" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="658" y="205" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="start">se optimiza y se guarda una vez</text>
+<rect x="28" y="330" width="824" height="72" rx="12" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="48" y="356" font-size="11.5" font-weight="400" fill="#0f172a" text-anchor="start">La optimización corre una sola vez, cuando la página se guarda: imagen LCP, CSS y JS, fuentes y terceros.</text>
+<text x="48" y="376" font-size="11.5" font-weight="400" fill="#0f172a" text-anchor="start">La purga es por contenido: cuando algo cambia se invalida sólo lo que cambió, no el sitio entero.</text>
+<text x="48" y="396" font-size="11.5" font-weight="400" fill="#0f172a" text-anchor="start">Ninguna visita recalcula el HTML que ya está guardado.</text>
+</svg>

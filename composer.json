@@ -1,0 +1,65 @@
+{
+    "name": "wearewe/we-cache",
+    "description": "Page cache and performance optimizations for Core Web Vitals, without a CDN or external services.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "wordpress",
+        "cache",
+        "performance"
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "brain/monkey": "^2.6",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "php-stubs/wordpress-stubs": "^6.4",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^10.5",
+        "roots/wordpress-no-content": "^7.1",
+        "szepeviktor/phpstan-wordpress": "^2.0",
+        "wp-coding-standards/wpcs": "^3.0",
+        "yoast/phpunit-polyfills": "^2.0",
+        "matthiasmullie/minify": "^1.3"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WeCache\\": "plugin/src/",
+            "WeCache\\Tests\\": "tests/",
+            "WeCache\\Tests\\Unit\\": "tests/unit/",
+            "WeCache\\Tests\\DropIn\\": "tests/dropin/",
+            "WeCache\\Tests\\Integration\\": "tests/integration/"
+        },
+        "classmap": [
+            "tests/"
+        ]
+    },
+    "scripts": {
+        "test": [
+            "@test:unit",
+            "@test:dropin"
+        ],
+        "test:unit": "phpunit --testsuite unit",
+        "test:dropin": "phpunit --testsuite dropin",
+        "test:integration": "phpunit --testsuite integration",
+        "lint": "phpcs",
+        "lint:fix": "phpcbf",
+        "stan": "phpstan analyse --memory-limit=1G --no-progress"
+    },
+    "scripts-descriptions": {
+        "test": "Unit (Brain Monkey) and drop-in (subprocess) suites; no WordPress install required.",
+        "test:unit": "Unit suite: plugin classes and optimizer/server modules with mocked WordPress functions.",
+        "test:dropin": "Drop-in suite: boots advanced-cache.php in a subprocess with a temporary cache root.",
+        "test:integration": "Integration suite against @wordpress/env (needs Docker and `npx @wordpress/env start`).",
+        "lint": "PHP_CodeSniffer with WordPress-Extra.",
+        "stan": "PHPStan level 6 with the WordPress extension."
+    }
+}

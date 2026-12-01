@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+	bootstrap="tests/bootstrap.php"
+	colors="true"
+	beStrictAboutOutputDuringTests="true"
+	cacheDirectory=".phpunit.cache"
+	displayDetailsOnTestsThatTriggerWarnings="true"
+	displayDetailsOnTestsThatTriggerDeprecations="false"
+>
+	<testsuites>
+		<!-- Subprocess: boots drop-in/advanced-cache.php with a fake $_SERVER and a
+		     temporary cache root outside wp-content. No WordPress, no database. -->
+		<testsuite name="dropin">
+			<directory suffix="Test.php">tests/dropin</directory>
+		</testsuite>
+		<!-- Brain Monkey: plugin classes with WordPress functions mocked. Recursive:
+		     subfolders such as tests/unit/Optimizer or tests/unit/Media are found. -->
+		<testsuite name="unit">
+			<directory suffix="Test.php">tests/unit</directory>
+		</testsuite>
+		<!-- @wordpress/env over HTTP; skipped unless WE_CACHE_ENV_URL is reachable. -->
+		<testsuite name="integration">
+			<directory suffix="Test.php">tests/integration</directory>
+		</testsuite>
+	</testsuites>
+	<source>
+		<include>
+			<directory suffix=".php">plugin</directory>
+			<file>drop-in/advanced-cache.php</file>
+		</include>
+	</source>
+</phpunit>

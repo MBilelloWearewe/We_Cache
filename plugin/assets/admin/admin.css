@@ -1,0 +1,82 @@
+/*
+ * We Cache — panel de administración (G6).
+ *
+ * Sólo presentación: no oculta controles ni decide nada. La pantalla funciona
+ * igual sin esta hoja; los colores sólo hacen legible el indicador de riesgo y
+ * el estado del diagnóstico.
+ */
+
+.we-cache-admin .we-cache-tab-description {
+	max-width: 60em;
+	color: #50575e;
+}
+
+.we-cache-admin .we-cache-risk {
+	display: inline-block;
+	margin: 6px 0 0;
+	padding: 1px 8px;
+	border-radius: 9px;
+	font-size: 12px;
+	line-height: 1.7;
+	border: 1px solid currentColor;
+}
+
+.we-cache-admin .we-cache-risk--bajo {
+	color: #007017;
+}
+
+.we-cache-admin .we-cache-risk--medio {
+	color: #8a6100;
+}
+
+.we-cache-admin .we-cache-risk--alto {
+	color: #b32d2e;
+}
+
+.we-cache-admin .we-cache-summary td:first-child {
+	width: 40%;
+}
+
+.we-cache-admin .we-cache-status {
+	font-weight: 600;
+}
+
+.we-cache-admin .we-cache-status--ok {
+	color: #007017;
+}
+
+.we-cache-admin .we-cache-status--warn {
+	color: #8a6100;
+}
+
+.we-cache-admin .we-cache-status--fail {
+	color: #b32d2e;
+}
+
+.we-cache-admin .we-cache-status--unknown {
+	color: #50575e;
+}
+
+.we-cache-admin .we-cache-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.we-cache-admin .we-cache-actions form {
+	margin: 0;
+}
+
+.we-cache-admin .we-cache-log {
+	max-height: 320px;
+	overflow: auto;
+	padding: 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+
+.we-cache-admin textarea.code {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+}

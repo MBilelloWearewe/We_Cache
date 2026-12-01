@@ -1,0 +1,37 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+
+parameters:
+	level: 6
+	paths:
+		- plugin
+		- plugin/src
+		- drop-in
+		- tests/unit
+		- tests/dropin
+		- tests/bootstrap.php
+
+	# The 0.1.0 tree is kept untouched and unused (rule R9 of the plan).
+	# `plugin/drop-in/advanced-cache.php` is the shipped mirror of
+	# `drop-in/advanced-cache.php` with the same bytes: it is analysed once, at
+	# the drop-in copy the tests and the harness actually boot.
+	excludePaths:
+		- we-cache/*
+		- vendor/*
+		- plugin/drop-in/*
+
+	# The plugin entry point defines WE_CACHE_DIR/WE_CACHE_FILE and is read here
+	# for those symbols only; PHPStan parses bootstrap files, it does not run
+	# WordPress.
+	bootstrapFiles:
+		- plugin/we-cache.php
+
+	# WordPress core does not annotate its own functions: a value typed array in
+	# a docblock is a promise, not a proof.
+	treatPhpDocTypesAsCertain: false
+
+	# No ignoreErrors and no baseline. G0 is not allowed to change plugin/ or
+	# drop-in/ code, so the findings that already exist in the deployed 0.3.0
+	# stay visible and exit non-zero until G3 fixes the lines; they are listed
+	# with file:line in docs/evidence/2026-11-30-G0.2/composer-stan.txt.
+	reportUnmatchedIgnoredErrors: true

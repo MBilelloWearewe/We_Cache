@@ -1,0 +1,117 @@
+<?xml version="1.0"?>
+<ruleset name="We Cache">
+	<description>WordPress-Extra for the plugin and its tests; the pre-WordPress drop-in keeps only the exceptions WordPress itself forces.</description>
+
+	<file>plugin/</file>
+	<file>drop-in/</file>
+	<file>tests/</file>
+
+	<!-- Not plugin source: dependencies, the unused 0.1.0 tree (R9), and the
+	     read-only copies of what is deployed / audited. The 0.1.0 tree is excluded
+	     by naming both directory levels: this repo itself lives in
+	     `…/repositorios/we-cache`, so a `*/we-cache/*` pattern also matched the
+	     absolute path of every file under `plugin/` and silently emptied the file
+	     list — `composer lint` reported success without checking anything. -->
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<exclude-pattern>*/we-cache/we-cache/*</exclude-pattern>
+	<exclude-pattern>*/docs/*</exclude-pattern>
+	<exclude-pattern>*/audit-2026-11-30/*</exclude-pattern>
+
+	<arg name="extensions" value="php"/>
+	<arg value="ps"/>
+	<arg name="parallel" value="8"/>
+	<arg name="cache" value=".phpcs.cache"/>
+	<arg name="basepath" value="."/>
+
+	<config name="minimum_wp_version" value="6.4"/>
+	<config name="testVersion" value="8.0-"/>
+	<config name="ignore_warnings_on_exit" value="0"/>
+
+	<rule ref="WordPress-Extra"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="we-cache"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- plugin/drop-in/advanced-cache.php is a byte-for-byte mirror of
+	     drop-in/advanced-cache.php (the copy the plugin installs, and the one that
+	     ships inside the ZIP). Two identical files define the same two classes, so
+	     phpcs rightly reports a duplicate name; a test pins the mirror byte a byte
+	     (PluginBootstrapTest::test_the_shipped_drop_in_is_byte_identical), which is
+	     a stronger guarantee than the sniff and the reason it is excluded here.
+	     The plugin/src exclusion below is different: there the file name follows
+	     the class name, so nothing is duplicated. -->
+	<rule ref="Generic.Classes.DuplicateClassName">
+		<exclude-pattern>plugin/drop-in/*</exclude-pattern>
+	</rule>
+
+	<!-- WordPress loads advanced-cache.php by that exact file name, before any
+	     plugin code exists: the class name cannot drive the file name here. -->
+	<rule ref="WordPress.Files.FileName">
+		<exclude-pattern>drop-in/*</exclude-pattern>
+		<!-- plugin/src is PSR-4 (WeCache\…): one class per file, file named after
+		     the class, which is the point of the namespace. -->
+		<exclude-pattern>plugin/src/*</exclude-pattern>
+	</rule>
+
+	<!-- The drop-in runs before WordPress. WordPress does not exist when it runs,
+	     so the WordPress APIs these sniffs demand do not exist either: there is no
+	     wp_unslash(), no WP_Filesystem, no wp_parse_url(), no wp_delete_file() and
+	     no place to report a warning without corrupting the page it is serving.
+	     Every finding below is forced by that constraint, not ignored by taste. -->
+	<rule ref="WordPress.Security.ValidatedSanitizedInput">
+		<exclude-pattern>drop-in/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.WP.AlternativeFunctions">
+		<exclude-pattern>drop-in/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.PHP.NoSilencedErrors">
+		<exclude-pattern>drop-in/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.WP.DiscouragedFunctions">
+		<exclude-pattern>drop-in/*</exclude-pattern>
+	</rule>
+
+	<!-- The drop-in runs before WordPress: it deliberately defines two global
+	     classes in one file (engine + optimizer) and cannot autoload. -->
+	<rule ref="Generic.Files.OneObjectStructurePerFile">
+		<exclude-pattern>drop-in/*</exclude-pattern>
+	</rule>
+	<rule ref="Universal.Files.SeparateFunctionsFromOO">
+		<exclude-pattern>drop-in/*</exclude-pattern>
+	</rule>
+
+	<!-- Test harnesses are not shipped: they use the filesystem and exec()
+	     wrappers (proc_open) that the plugin itself must never use. -->
+	<rule ref="WordPress.WP.AlternativeFunctions">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.PHP.DiscouragedPHPFunctions">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.Security.EscapeOutput">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.Security.ValidatedSanitizedInput">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
+	<rule ref="Squiz.Commenting.FunctionComment.Missing">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
+	<!-- PHPUnit test classes are named after the unit under test
+	     (`StoreGuardsTest`) and autoloaded by that name; the WordPress file-name
+	     convention would rename them. -->
+	<rule ref="WordPress.Files.FileName">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
+	<!-- Tests make and remove their own temporary trees: warning-free cleanup is
+	     the point, and a warning here is not a page being served. -->
+	<rule ref="WordPress.PHP.NoSilencedErrors">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
+</ruleset>

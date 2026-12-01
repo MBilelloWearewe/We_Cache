@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif">
+<title>TTFB medido en el servidor</title>
+<rect x="0.5" y="0.5" width="879" height="429" rx="16" fill="#ffffff" stroke="#d8dee6" stroke-width="1"/>
+<text x="28" y="40" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">TTFB medido en el servidor</text>
+<text x="28" y="62" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Tiempo hasta el primer byte · mediana de 5 pedidos</text>
+<line x1="28" y1="76" x2="852" y2="76" stroke="#e2e8f0" stroke-width="1"/>
+<text x="28" y="100" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">Sitio A</text>
+<text x="28" y="117" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">Sitio institucional con catálogo de productos (WordPress + Divi, SiteGround)</text>
+<rect x="258" y="132" width="440" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="258" y="132" width="362.76" height="18" rx="4" fill="#6b7280"/>
+<text x="246" y="145" font-size="11.5" font-weight="400" fill="#334155" text-anchor="end">Sin cache</text>
+<text x="612.76" y="145" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="end">670–742 ms</text>
+<rect x="258" y="166" width="440" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="258" y="166" width="5.38" height="18" rx="4" fill="#3d5a80"/>
+<text x="246" y="179" font-size="11.5" font-weight="400" fill="#334155" text-anchor="end">Solo cache del hosting (SiteGround)</text>
+<text x="271.38" y="179" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start">~11 ms</text>
+<rect x="258" y="200" width="440" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="258" y="200" width="7.33" height="18" rx="4" fill="#0f766e"/>
+<text x="246" y="213" font-size="11.5" font-weight="400" fill="#334155" text-anchor="end">We Cache</text>
+<text x="273.33" y="213" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start">13–15 ms</text>
+<text x="28" y="260" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">Sitio B</text>
+<text x="28" y="277" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">Sitio de marca con catálogo y actividades (WordPress + Divi, SiteGround)</text>
+<rect x="258" y="292" width="440" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="258" y="292" width="418" height="18" rx="4" fill="#6b7280"/>
+<text x="246" y="305" font-size="11.5" font-weight="400" fill="#334155" text-anchor="end">Sin cache</text>
+<text x="668" y="305" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="end">~855 ms</text>
+<rect x="258" y="326" width="440" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="258" y="326" width="8.8" height="18" rx="4" fill="#0f766e"/>
+<text x="246" y="339" font-size="11.5" font-weight="400" fill="#334155" text-anchor="end">We Cache</text>
+<text x="274.8" y="339" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start">15–18 ms</text>
+<rect x="28" y="377" width="10" height="10" rx="2" fill="#6b7280"/>
+<text x="43" y="386" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">Sin cache</text>
+<rect x="116.81" y="377" width="10" height="10" rx="2" fill="#3d5a80"/>
+<text x="131.81" y="386" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">Solo cache del hosting (SiteGround)</text>
+<rect x="363.96" y="377" width="10" height="10" rx="2" fill="#0f766e"/>
+<text x="378.96" y="386" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">We Cache</text>
+<text x="28" y="412" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">Menos es mejor. Medido desde el servidor, no desde una oficina con latencia.</text>
+</svg>

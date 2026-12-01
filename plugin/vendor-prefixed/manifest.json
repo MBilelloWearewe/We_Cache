@@ -1,0 +1,43 @@
+{
+    "generated_by": "scripts/build-vendor-prefixed.php",
+    "prefix": "WeCache\\Vendor\\",
+    "extension": ".inc",
+    "packages": {
+        "matthiasmullie/minify": {
+            "version": "1.3.76",
+            "license": "MIT",
+            "source": "vendor/matthiasmullie/minify",
+            "target": "matthiasmullie/minify",
+            "notice": "Copyright (c) 2012 Matthias Mullie"
+        },
+        "matthiasmullie/path-converter": {
+            "version": "1.1.3",
+            "license": "MIT",
+            "source": "vendor/matthiasmullie/path-converter",
+            "target": "matthiasmullie/path-converter",
+            "notice": "Copyright (c) 2015 Matthias Mullie"
+        }
+    },
+    "files": {
+        "autoload.php": "06c891366ec18e6688078d9cfd03c17c6d001111be6505cdbeff69a52cc5e634",
+        "licenses/matthiasmullie-minify-LICENSE": "a22eb1fdbed38ffff03a374167c1c2e937fde4e861e51ac82c79a0b64373aff3",
+        "licenses/matthiasmullie-path-converter-LICENSE": "90174493ea8bc0b59baed8caf11e9d9619f73230bd12ccf391ddb2d5fb2cfb59",
+        "matthiasmullie/minify/data/js/keywords_after.txt": "34e4053106b6b1ac6ae491a5f4368b3164da4bc5ae48302cc04428bc08273aeb",
+        "matthiasmullie/minify/data/js/keywords_before.txt": "a34f54948fc08b7c4ad4f843b2e78da6d4651fa502a413f096ab4e02fafc715f",
+        "matthiasmullie/minify/data/js/keywords_reserved.txt": "466efddcb3218ba93c637c08444a7a37e0aa252b8c48ec7c262c0606d753a4f4",
+        "matthiasmullie/minify/data/js/operators.txt": "4307473e85eb5a984e64133015158b73123a1b9837b02e9ec5f2e149b469a819",
+        "matthiasmullie/minify/data/js/operators_after.txt": "cb9fe4853df4c7131f8b8c032df1100694e214a0e4c14635b1c520971ff74142",
+        "matthiasmullie/minify/data/js/operators_before.txt": "0531029c1baef2caafc8f38a4fa143e0df0ec5bc707e80daed7872f20822b874",
+        "matthiasmullie/minify/src/CSS.inc": "8018bfb66bb6573fe2e2a8cc74affb1d6d8eeaf861a71207b7d974d0ea3f63d6",
+        "matthiasmullie/minify/src/Exception.inc": "1507cbcbd218ba10d5c4316aa3afec0ab96976ff9c2b43cdaced58188b3cf349",
+        "matthiasmullie/minify/src/Exceptions/BasicException.inc": "19808ed97854a56fbb7ec3e74c22e88d047054aebb11c66663b071763ffd0e40",
+        "matthiasmullie/minify/src/Exceptions/FileImportException.inc": "1e0ae1777a304a7b7e6f217548fa3b7f9cf91181f2cc1b1e4b06a75ba12315b8",
+        "matthiasmullie/minify/src/Exceptions/IOException.inc": "3ccae84ad2e6b49a56e871b1cff5057e6e3a29f26dc09a14721b73fef2ff74ec",
+        "matthiasmullie/minify/src/Exceptions/PatternMatchException.inc": "b5c0ea3bf07dd9ce20d39fb808a83568a5f0ad76448f105c7b3e8c6e4139e698",
+        "matthiasmullie/minify/src/JS.inc": "35f833415f4442aa0f7b94152fa2a3a3ce0f58b1302dba52b0433d71ef2c7051",
+        "matthiasmullie/minify/src/Minify.inc": "1c68c4385251fe9d1dc53fa783a1b1a8bb7cb4dd5f90668914b7590bd16d4de4",
+        "matthiasmullie/path-converter/src/Converter.inc": "d659e73a0296b0fc4f7dfa646097c053a5a161306b7c59e53ac36629d95e839a",
+        "matthiasmullie/path-converter/src/ConverterInterface.inc": "2643f5d20095db3c8ba8b0d4f0b7d18fe67f5e9042aa815cfc49f5e67f23c19a",
+        "matthiasmullie/path-converter/src/NoConverter.inc": "2446d525c01de66e4447ac7dedbc63cf862e2fd9d11d52eb8a62485ea89cb934"
+    }
+}
